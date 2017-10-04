@@ -12,6 +12,7 @@ DLinkedList list;
 * getFirst(...)     **_(Tom)_**
 * addLast(...)      **_(Kyla)_**
 * getLast(...)      **_(Kyla)_**
+* getNode(...)      **_(Kyla)_**
 * get(...)          **_(Kyla)_**
 * toString(...)     **_(Tom)_**
 * contains(...)     **_(Kyla)_**
