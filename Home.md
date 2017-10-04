@@ -6,7 +6,7 @@ Welcome to the LinkedListReview wiki!
 DLinkedList list;
 
 ## **DLinkedList.java**
-* Node head;
+Node head;
 
 * addFirst(...)     **_(Tom)_**
 * getFirst(...)     **_(Tom)_**
